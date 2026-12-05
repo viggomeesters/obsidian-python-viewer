@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3 - 2026-12-05
+
+- Open `.pyw` files in Python Viewer as well as `.py` (contributed by @terroreinhorn in #10).
+
 ## 0.1.2 - 2026-11-16
 
 - Maintenance verification for Obsidian 1.15.1 on macOS desktop.
