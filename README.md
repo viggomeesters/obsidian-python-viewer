@@ -11,13 +11,13 @@
 
 # Python Viewer
 
-Python Viewer is a read-only plugin for browsing `.py` files as source plus a compact structure outline. It is built for quick inspection of scripts, generated code, migration utilities, and agent output without turning the vault into an IDE.
+Python Viewer is a read-only plugin for browsing `.py` and `.pyw` files as source plus a compact structure outline. It is built for quick inspection of scripts, generated code, migration utilities, and agent output without turning the vault into an IDE.
 
 ![Python Viewer preview](assets/screenshot.svg)
 
 ## Features
 
-- Opens `.py` files in a dedicated view.
+- Opens `.py` and `.pyw` files in a dedicated view.
 - Shows a structure view with imports, decorators, classes, functions, methods, and top-level constants.
 - Provides a source view with line numbers and lightweight Python syntax highlighting.
 - Filters symbols and source lines by name, kind, detail, and source text.
@@ -69,7 +69,7 @@ https://github.com/viggomeesters/obsidian-python-viewer
 
 ## Usage
 
-Open any `.py` file in your vault. The file opens with Python Viewer.
+Open any `.py` or `.pyw` file in your vault. The file opens with Python Viewer.
 
 Use the toolbar to:
 

@@ -23,6 +23,7 @@ const assertions = [
   [manifest.id === "python-viewer", "manifest id is python-viewer"],
   [manifest.version === releasePackage.version && /^\d+\.\d+\.\d+$/.test(manifest.version) && releaseVersions[manifest.version] === manifest.minAppVersion, "release version matches package and supported app version"],
   [main.includes("registerExtensions(PYTHON_EXTENSIONS"), "extensions are registered"],
+  [main.includes('const PYTHON_EXTENSIONS = ["py", "pyw"]'), "py and pyw extensions are supported"],
   [main.includes("type ViewMode = \"structure\" | \"source\""), "structure/source mode exists"],
   [main.includes("renderStructure(container, parsed, this.filterValue"), "structure view code path exists"],
   [main.includes("renderSource(container, parsed.renderedLines"), "source view code path exists"],

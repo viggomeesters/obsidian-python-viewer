@@ -17,7 +17,7 @@ import {
 } from "./parser";
 
 const VIEW_TYPE_PYTHON_VIEWER = "python-viewer";
-const PYTHON_EXTENSIONS = ["py"];
+const PYTHON_EXTENSIONS = ["py", "pyw"];
 
 type ViewMode = "structure" | "source";
 
@@ -148,7 +148,7 @@ class PythonViewerView extends TextFileView {
     }
 
     if (!isPythonFile(this.file)) {
-      renderMessage(container, "This viewer only supports .py files.");
+      renderMessage(container, "This viewer only supports .py and .pyw files.");
       return;
     }
 
@@ -478,7 +478,7 @@ function renderMessage(parent: HTMLElement, message: string): void {
 }
 
 function isPythonFile(file: TFile | null): file is TFile {
-  return file instanceof TFile && file.extension.toLowerCase() === "py";
+  return file instanceof TFile && PYTHON_EXTENSIONS.includes(file.extension.toLowerCase());
 }
 
 function getErrorMessage(error: unknown): string {
