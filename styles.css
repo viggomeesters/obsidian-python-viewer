@@ -276,7 +276,7 @@
 }
 
 .python-viewer__token-constant {
-  color: var(--code-tag);
+  color: var(--code-normal);
 }
 
 .python-viewer__token-name {
