@@ -5,8 +5,8 @@ Build the plugin and install only the runtime files:
 ```bash
 npm install
 npm run build
-mkdir -p "/Users/viggomeesters/Library/Mobile Documents/iCloud~md~obsidian/Documents/vault/.obsidian/plugins/python-viewer"
-cp main.js manifest.json styles.css "/Users/viggomeesters/Library/Mobile Documents/iCloud~md~obsidian/Documents/vault/.obsidian/plugins/python-viewer/"
+mkdir -p "<vault>/.obsidian/plugins/python-viewer"
+cp main.js manifest.json styles.css "<vault>/.obsidian/plugins/python-viewer/"
 ```
 
-Then enable `python-viewer` in `.obsidian/community-plugins.json` or through the Community plugins settings screen.
+Replace `<vault>` with the path to your vault. Then enable `python-viewer` in `.obsidian/community-plugins.json` or through the Community plugins settings screen.
