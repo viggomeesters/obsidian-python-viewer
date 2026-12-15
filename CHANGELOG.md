@@ -1,6 +1,8 @@
 # Changelog
 
-## [Unreleased]
+All notable changes to Python Viewer are documented here.
+
+## [0.1.4] - 2026-12-15
 
 - Syntax, warning and error colours come from the theme (Obsidian's `--code-*` and `--color-*` variables), so the viewer follows the theme and light/dark mode like code blocks do. UPPER_CASE constants take the normal code colour.
 
@@ -18,9 +20,6 @@
 - Cross-platform production build.
 - Plugin-version to min-app-version mapping.
 - Current Community installation documentation.
-
-
-All notable changes to Python Viewer are documented here.
 
 ## 0.1.0 - 2026-06-07
 
