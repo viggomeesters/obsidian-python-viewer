@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-- Syntax, warning and error colours come from the theme (Obsidian's `--code-*` and `--color-*` variables), so the viewer follows the theme and light/dark mode like code blocks do.
+- Syntax, warning and error colours come from the theme (Obsidian's `--code-*` and `--color-*` variables), so the viewer follows the theme and light/dark mode like code blocks do. UPPER_CASE constants take the normal code colour.
 
 ## 0.1.3 - 2026-12-05
 
