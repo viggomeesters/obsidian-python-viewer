@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased]
+
+- Syntax, warning and error colours come from the theme (Obsidian's `--code-*` and `--color-*` variables), so the viewer follows the theme and light/dark mode like code blocks do.
+
 ## 0.1.3 - 2026-12-05
 
 - Open `.pyw` files in Python Viewer as well as `.py` (contributed by @terroreinhorn in #10).
