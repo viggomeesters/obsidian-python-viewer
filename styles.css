@@ -4,8 +4,8 @@
   --python-viewer-accent: var(--interactive-accent);
   --python-viewer-bg: var(--background-primary);
   --python-viewer-row: var(--background-secondary);
-  --python-viewer-warning: #b45309;
-  --python-viewer-error: #b91c1c;
+  --python-viewer-warning: var(--color-orange);
+  --python-viewer-error: var(--color-red);
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -246,37 +246,37 @@
 }
 
 .python-viewer__token-comment {
-  color: #64748b;
+  color: var(--code-comment);
 }
 
 .python-viewer__token-keyword {
-  color: #7c3aed;
+  color: var(--code-keyword);
   font-weight: 700;
 }
 
 .python-viewer__token-string {
-  color: #047857;
+  color: var(--code-string);
 }
 
 .python-viewer__token-number {
-  color: #b45309;
+  color: var(--code-value);
 }
 
 .python-viewer__token-decorator {
-  color: #be123c;
+  color: var(--code-important);
 }
 
 .python-viewer__token-definition {
-  color: #2563eb;
+  color: var(--code-function);
   font-weight: 700;
 }
 
 .python-viewer__token-import {
-  color: #0f766e;
+  color: var(--code-property);
 }
 
 .python-viewer__token-constant {
-  color: #0369a1;
+  color: var(--code-tag);
 }
 
 .python-viewer__token-name {
